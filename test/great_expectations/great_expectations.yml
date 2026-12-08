@@ -66,6 +66,10 @@ validation_operators:
     - name: update_data_docs
       action:
         class_name: UpdateDataDocsAction
+    - name: deploy_diagnostics
+      action:
+        module_name: data_docs_utils
+        class_name: DataDocsDeployDiagnostics
       # - name: send_slack_notification_on_validation_result
       #   action:
       #     class_name: SlackNotificationAction
